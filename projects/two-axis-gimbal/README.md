@@ -9,19 +9,27 @@ July to August 2025 · Team lead · National Undergraduate Electronic Design Con
 - Configured DMA reception with UART idle-line detection across multiple serial ports. Used ring buffers to separate incoming serial data from packet parsing.
 - Brought up the board and integrated the buttons and OLED status display. Verified communication between peripherals and the main controller during board-level testing.
 
-## Result
+## Project source excerpts
 
-The team received Guangdong First Prize. The photo shows the board during a power-on test with the OLED status display.
+| File | What it shows |
+| --- | --- |
+| [key_input_excerpt.c](code/archive/key_input_excerpt.c) | The board's original STM32 HAL routine for reading four physical buttons. |
+| [oled_startup_excerpt.c](code/archive/oled_startup_excerpt.c) | The original display startup routine, which initializes and clears the OLED. |
 
-<img src="assets/board-bring-up.png" alt="Powered STM32 prototype board with an OLED status display" width="390">
+These excerpts are from the archived competition firmware. They depend on the board support package and display driver.
 
-![Assembled STM32 expansion board with buttons and an OLED](assets/expansion-board.jpg)
+## Hardware and testing
 
-The assembly and power-on photos come from the project archive and my engineering portfolio.
+The team received Guangdong First Prize. These two photos show the assembled expansion board and its OLED during power-on testing.
 
-## Code
+<table><tr>
+<td width="50%"><a href="assets/board-bring-up.png"><img src="assets/board-bring-up.png" alt="Prototype board and OLED during power-on testing" width="285"></a></td>
+<td width="50%"><a href="assets/expansion-board.jpg"><img src="assets/expansion-board.jpg" alt="Assembled expansion board with buttons and OLED" width="420"></a></td>
+</tr><tr><td>OLED power-on test</td><td>Expansion board assembly</td></tr></table>
 
-The public code is a standalone environment-sensor telemetry example. It demonstrates periodic acquisition, queue-based logging, and FIFO behavior using a lab sensor and console.
+## Standalone telemetry demonstration
+
+This separately prepared lab example demonstrates periodic sensor acquisition, queue-based logging, and serial FIFO behavior.
 
 | File | What to look at |
 | --- | --- |

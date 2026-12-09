@@ -2,7 +2,10 @@
 
 October 2023 to January 2025 · China Robot and Artificial Intelligence Competition
 
-<img src="assets/robot.png" alt="Omnidirectional competition robot with onboard display and lidar" width="420">
+<table><tr>
+<td width="50%"><a href="assets/robot.png"><img src="assets/robot.png" alt="Omnidirectional competition robot with display and lidar" width="280"></a></td>
+<td width="50%"><a href="assets/competition-course.jpg"><img src="assets/competition-course.jpg" alt="Autonomous navigation robot on the indoor course" width="400"></a></td>
+</tr><tr><td>Competition prototype</td><td>Indoor navigation course</td></tr></table>
 
 ## My contribution
 
@@ -21,13 +24,9 @@ The robot was tested on the competition course. Our team received a national sec
 | Per-goal timeout | 60 s |
 | Occupancy-grid resolution | 2 cm per cell |
 
-![Occupancy grid with six numbered goal positions](assets/navigation-map.png)
+<a href="assets/navigation-map.png"><img src="assets/navigation-map.png" alt="Occupancy grid with six numbered goal positions" width="500"></a>
 
 The markers represent configured goal positions. Grid resolution is a map setting.
-
-![Indoor autonomous navigation course](assets/competition-course.jpg)
-
-The robot on the indoor navigation course, from the original project deck.
 
 ## Code
 
@@ -36,6 +35,7 @@ The robot on the indoor navigation course, from the original project deck.
 | [dispatch.py](code/dispatch.py) | Sequential dispatch, execution status, and route termination on failure |
 | [run_route.py](code/run_route.py) | A console demo and a ROS 1 adapter for `move_base`. On timeout the adapter cancels the active goal. |
 | [route.csv](code/route.csv) | Six poses transcribed from the archived ROS launch configuration. Coordinates are in meters, and yaw is in degrees. |
+| [move_base_goal_excerpt.py](code/archive/move_base_goal_excerpt.py) | Original navigation-only excerpt showing how a map-frame goal and heading are passed to the ROS action client. |
 
 Run the example from this project directory with Python 3.8 or later.
 
