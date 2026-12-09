@@ -2,6 +2,12 @@
 
 July to August 2025 · Team lead · National Undergraduate Electronic Design Contest
 
+**Result:** Guangdong First Prize
+
+<a href="assets/mobile-base.png"><img src="assets/mobile-base.png" alt="Wheeled chassis and onboard electronics from the competition prototype" width="680"></a>
+
+Mobile base and onboard electronics from the prototype photo in my portfolio.
+
 ## My contribution
 
 - Designed the system, selected the hardware, and developed the STM32F407 firmware.
@@ -18,14 +24,21 @@ July to August 2025 · Team lead · National Undergraduate Electronic Design Con
 
 These excerpts are from the archived competition firmware. They depend on the board support package and display driver.
 
-## Hardware and testing
+## Board assembly and power-on test
 
-The team received Guangdong First Prize. These two photos show the assembled expansion board and its OLED during power-on testing.
+The expansion board connects the controls and display. The OLED photo records the board's power-on check.
 
 <table><tr>
-<td width="50%"><a href="assets/board-bring-up.png"><img src="assets/board-bring-up.png" alt="Prototype board and OLED during power-on testing" width="285"></a></td>
-<td width="50%"><a href="assets/expansion-board.jpg"><img src="assets/expansion-board.jpg" alt="Assembled expansion board with buttons and OLED" width="420"></a></td>
-</tr><tr><td>OLED power-on test</td><td>Expansion board assembly</td></tr></table>
+<td width="50%"><a href="assets/expansion-board.jpg"><img src="assets/expansion-board.jpg" alt="Assembled expansion board with buttons and OLED" width="330"></a></td>
+<td width="50%"><a href="assets/board-bring-up.png"><img src="assets/board-bring-up.png" alt="Prototype board and OLED during power-on testing" width="330"></a></td>
+</tr><tr><td>Expansion board assembly</td><td>OLED power-on test</td></tr></table>
+
+## Course test and drawing result
+
+<table><tr>
+<td width="50%"><a href="assets/line-following-test.png"><img src="assets/line-following-test.png" alt="Mobile robot on an indoor line-following course" width="330"></a></td>
+<td width="50%"><a href="assets/circle-drawing-result.png"><img src="assets/circle-drawing-result.png" alt="Recorded paper trace from the circle-drawing demonstration" width="330"></a></td>
+</tr><tr><td>Line-following test</td><td>Circle-drawing result</td></tr></table>
 
 ## Standalone telemetry demonstration
 
