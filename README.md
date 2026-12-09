@@ -2,6 +2,16 @@
 
 I'm Hongbo Xiao, an electronics engineering student at Guangdong Ocean University. I work on robot software and embedded control, from prototyping in simulation to troubleshooting on physical hardware.
 
+[View the full engineering portfolio (PDF, Chinese)](portfolio/Hongbo_Xiao_Engineering_Portfolio.pdf)
+
+## Portfolio overview
+
+The portfolio covers four projects: an STM32 development board, a ROS omnidirectional mobile robot, a two-axis gimbal and vision control system, and a five-bar self-balancing robot. It documents my contributions to firmware development, board bring-up, robot navigation, and motion control through prototype photos, navigation maps, and recorded test plots. It also includes my published research and selected competition awards.
+
+作品集收录 STM32 开发板、ROS 全向移动机器人、二维云台与视觉控制系统、五连杆平衡轮腿智能车四项工程实践。结合实物照片、导航地图和调试曲线，展示我在嵌入式固件、板级联调、机器人导航和运动控制中的具体工作，并附论文成果与竞赛荣誉。
+
+## Project code and evidence
+
 | Project | My contributions | Engineering evidence and code |
 | --- | --- | --- |
 | [ROS Omnidirectional Mobile Robot](projects/ros-mobile-robot/) | Deployed ROS on an Intel NUC, integrated the STM32F4 chassis, and implemented multi-goal navigation and voice interaction | Prototype photo, competition map, archived route, and a runnable waypoint demo |
