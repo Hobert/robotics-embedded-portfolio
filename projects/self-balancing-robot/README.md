@@ -12,10 +12,13 @@ October 2024 to May 2025 · National University Students Intelligent Car Race, W
 ## Prototype and course tests
 
 <img src="assets/robot.png" alt="Five-bar, two-wheel robot prototype" width="310">
+<img src="assets/five-bar-linkage.png" alt="CAD view of the five-bar wheel-leg mechanism" width="260">
 
 The robot was tested on staggered single-sided bridges and transverse steps. The course specifications were 10–25 cm between bridge elements and up to 5 cm in step height.
 
 ![Robot on the transverse step course](assets/transverse-step.png)
+
+![Robot on the staggered bridge course](assets/staggered-bridge.jpg)
 
 ## Attitude data
 
@@ -24,3 +27,20 @@ The robot was tested on staggered single-sided bridges and transverse steps. The
 Recorded traces from the original project deck. Red is angular velocity, green is raw accelerometer input, and blue is the filter output.
 
 ![Comparison of three-axis gyroscope data before and after bias correction](assets/gyroscope-calibration.png)
+
+The mechanical render, course frames, and recorded traces come from the original project deck. The traces show the sensing and calibration work on the prototype.
+
+## Code
+
+| File | What to look at |
+| --- | --- |
+| [PID.c](code/PID.c) and [PID.h](code/PID.h) | TC264 project PID module, including controller state, integral clamping, and output saturation. The portfolio copy corrects duplicate application of the integral gain in the archived routine. |
+| [Akebi_imu.c](code/Akebi_imu.c) and [Akebi_imu.h](code/Akebi_imu.h) | Original board-dependent application code for IMU initialization and attitude processing. It refers to the original board support package. |
+| [pid_demo.c](code/pid_demo.c) | Host example exercising one cascaded angle/rate update, integral clamping, and output saturation. |
+
+Run the PID demo from this project directory with a C11 compiler.
+
+```sh
+cc -std=c11 -Wall -Wextra -pedantic code/PID.c code/pid_demo.c -o pid-demo
+./pid-demo
+```

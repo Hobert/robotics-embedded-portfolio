@@ -2,6 +2,8 @@
 
 October 2023 to January 2025 · China Robot and Artificial Intelligence Competition
 
+<img src="assets/robot.png" alt="Omnidirectional competition robot with onboard display and lidar" width="420">
+
 ## My contribution
 
 - Validated the navigation stack in Gazebo, then deployed ROS on an Intel NUC connected to the robot's STM32F4 chassis and a lidar.
@@ -22,3 +24,24 @@ The robot was tested on the competition course. Our team received a national sec
 ![Occupancy grid with six numbered goal positions](assets/navigation-map.png)
 
 The markers represent configured goal positions. Grid resolution is a map setting.
+
+![Indoor autonomous navigation course](assets/competition-course.jpg)
+
+The robot on the indoor navigation course, from the original project deck.
+
+## Code
+
+| File | What to look at |
+| --- | --- |
+| [dispatch.py](code/dispatch.py) | Sequential dispatch, execution status, and route termination on failure |
+| [run_route.py](code/run_route.py) | A console demo and a ROS 1 adapter for `move_base`. On timeout the adapter cancels the active goal. |
+| [route.csv](code/route.csv) | Six poses transcribed from the archived ROS launch configuration. Coordinates are in meters, and yaw is in degrees. |
+
+Run the example from this project directory with Python 3.8 or later.
+
+```sh
+python code/run_route.py
+python code/run_route.py --demo-timeout-at 3
+```
+
+The first command dispatches all six goals to a simulated executor. The second stops after a timeout at goal 3 and returns a nonzero exit status. The optional `--ros` adapter requires a running ROS 1 navigation stack and a route defined in that stack’s `map` frame. Use `--route PATH` to provide a route for your own map. The portfolio code was adapted from the original single-robot navigation workflow. The archived route is included as a test fixture.

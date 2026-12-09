@@ -2,10 +2,10 @@
 
 I'm Hongbo Xiao, an electronics engineering student at Guangdong Ocean University. I work on robot software and embedded control, from prototyping in simulation to troubleshooting on physical hardware.
 
-| Project | My contributions | Engineering evidence |
+| Project | My contributions | Engineering evidence and code |
 | --- | --- | --- |
-| [ROS Omnidirectional Mobile Robot](projects/ros-mobile-robot/) | Deployed ROS on an Intel NUC, integrated the STM32F4 chassis, and implemented multi-goal navigation and voice interaction | Six configured navigation goals, timeout handling, and a competition map |
-| [Two-Axis Gimbal and Vision Control System](projects/two-axis-gimbal/) | Led the team and developed the STM32F407 firmware, including FreeRTOS sampling and logging and asynchronous UART communication | Board bring-up photo and Guangdong First Prize in the National Undergraduate Electronic Design Contest |
-| [Five-Bar Self-Balancing Robot](projects/self-balancing-robot/) | Implemented attitude estimation, cascaded PID, and CCD-based line following. Modeled pitch dynamics in Simulink | Robot and course photos, plus recorded filter and gyroscope calibration plots |
+| [ROS Omnidirectional Mobile Robot](projects/ros-mobile-robot/) | Deployed ROS on an Intel NUC, integrated the STM32F4 chassis, and implemented multi-goal navigation and voice interaction | Prototype photo, competition map, archived route, and a runnable waypoint demo |
+| [Two-Axis Gimbal and Vision Control System](projects/two-axis-gimbal/) | Led the team and developed the STM32F407 firmware, including FreeRTOS sampling and logging and asynchronous UART communication | Original board photos, a standalone telemetry demo, and Guangdong First Prize |
+| [Five-Bar Self-Balancing Robot](projects/self-balancing-robot/) | Implemented attitude estimation, cascaded PID, and CCD-based line following. Modeled pitch dynamics in Simulink | Competition footage stills, recorded attitude traces, TC264 source excerpts, and a host-buildable PID demo |
 
-These are project case studies. Each page records my contributions, the prototype's validation, and selected engineering evidence.
+Each case study identifies which files came from the project archive and which were prepared as standalone demonstrations. The quick-start commands on each page run with Python or a C compiler and do not require the physical robots.
