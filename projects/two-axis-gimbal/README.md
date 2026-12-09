@@ -4,9 +4,9 @@ July to August 2025 · Team lead · National Undergraduate Electronic Design Con
 
 **Result:** Guangdong First Prize
 
-<a href="assets/mobile-base.png"><img src="assets/mobile-base.png" alt="Wheeled chassis and onboard electronics from the competition prototype" width="680"></a>
+<a href="assets/line-following-test.png"><img src="assets/line-following-test.png" alt="Complete mobile prototype on the indoor line-following course" width="426"></a>
 
-Mobile base and onboard electronics from the prototype photo in my portfolio.
+The mobile prototype during an indoor line-following test.
 
 ## My contribution
 
@@ -33,12 +33,11 @@ The expansion board connects the controls and display. The OLED photo records th
 <td width="50%"><a href="assets/board-bring-up.png"><img src="assets/board-bring-up.png" alt="Prototype board and OLED during power-on testing" width="330"></a></td>
 </tr><tr><td>Expansion board assembly</td><td>OLED power-on test</td></tr></table>
 
-## Course test and drawing result
+## Circle-drawing result
 
-<table><tr>
-<td width="50%"><a href="assets/line-following-test.png"><img src="assets/line-following-test.png" alt="Mobile robot on an indoor line-following course" width="330"></a></td>
-<td width="50%"><a href="assets/circle-drawing-result.png"><img src="assets/circle-drawing-result.png" alt="Recorded paper trace from the circle-drawing demonstration" width="330"></a></td>
-</tr><tr><td>Line-following test</td><td>Circle-drawing result</td></tr></table>
+<a href="assets/circle-drawing-result.png"><img src="assets/circle-drawing-result.png" alt="Recorded paper trace from the circle-drawing demonstration" width="330"></a>
+
+The paper trace recorded during the synchronized drawing test.
 
 ## Standalone telemetry demonstration
 
